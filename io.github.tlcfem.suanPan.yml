@@ -26,7 +26,7 @@ modules:
       - '-DSP_ENABLE_MKL=ON'
       - '-DSP_ENABLE_SHARED_MKL=OFF'
       - '-DSP_ENABLE_VTK=ON'
-      - '-DSUANPAN_DATE="Nov 26 2026"'
+      - '-DSUANPAN_DATE="Dec 10 2026"'
       - '-DVTK_PATH=/app/vtk/lib/cmake/vtk-9.7/'
     post-install:
       - install -Dm644 ../Resource/suanPan-ua.svg /app/share/icons/hicolor/scalable/apps/io.github.tlcfem.suanPan.svg
@@ -35,8 +35,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/TLCFEM/suanPan.git
-        tag: suanPan-v4.3
-        commit: 97a5e6365506c24b2d568c3a263caa5ae605408a
+        tag: suanPan-v4.4
+        commit: 01880e669888c66078920454fb3fa5f8597e5bfd
       - type: file
         path: io.github.tlcfem.suanPan.metainfo.xml
       - type: file
