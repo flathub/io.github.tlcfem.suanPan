@@ -35,7 +35,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/TLCFEM/suanPan.git
-        commit: 73c4467cc58cf199f7375d4fd6f31658c46b12ee
+        commit: ec70d0db2bac5f6b7fd6b82b59673be6bc5c1c67
       - type: file
         path: io.github.tlcfem.suanPan.metainfo.xml
       - type: file
